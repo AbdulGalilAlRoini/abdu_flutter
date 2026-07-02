@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1053279792023",
+    "project_id": "test-b045a",
+    "storage_bucket": "test-b045a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1053279792023:android:a8d37df6ce373dd74572d2",
+        "android_client_info": {
+          "package_name": "com.example.abdu_market_vs"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBI1kDxIC6T42PYevOssKzmtZ8zGzUZoZc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
